@@ -25,7 +25,7 @@
 
 1. Клонируйте репозиторий:
 ```bash
-git clone https://github.com/your-username/whatsapp-api-tests.git
+git clone https://github.com/TemplarD/whatsapp-api-tests.git
 cd whatsapp-api-tests
 ```
 
