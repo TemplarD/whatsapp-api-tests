@@ -1,11 +1,18 @@
 {
   "name": "whatsapp-api-tests",
   "version": "1.0.0",
+  "description": "Autotests for WhatsApp API using GREEN-API service",
+  "main": "dist/index.js",
   "scripts": {
-    "test": "jest",
+    "test": "jest --runInBand",
     "test:watch": "jest --watch",
-    "test:coverage": "jest --coverage"
+    "test:coverage": "jest --coverage",
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
   },
+  "keywords": ["whatsapp", "api", "tests", "jest", "typescript", "green-api"],
+  "author": "Your Name",
+  "license": "MIT",
   "devDependencies": {
     "@babel/core": "^7.22.0",
     "@babel/preset-env": "^7.22.0",
